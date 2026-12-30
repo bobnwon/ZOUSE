@@ -32,9 +32,9 @@ async function community(root,key,id){
  feed.innerHTML=(hosted?info+write(tag,key==='ideas'?'제안 남기기':'편지 쓰기')+' '+chip(issueBase+'?q='+encodeURIComponent('is:issue is:open "'+tag+'" in:title'),'모두 보기'):'')+error+items.map(o=>show(o,o.number)).join('')
  return
  }
- const entries=items.filter(o=>o.user.login.toLowerCase()===ghOwner.toLowerCase()).map(o=>({id:'gh-'+o.number,title:o.title.slice(4).trim(),body:o.body,date:o.created_at.slice(0,10),num:o.number})).concat(data.diary)
+ const entries=items.filter(o=>o.user.login.toLowerCase()===ghOwner.toLowerCase()).map(o=>({id:'gh-'+o.number,title:o.title.slice(4).trim(),body:o.body,date:o.created_at.slice(0,10),num:o.number})).concat(data.diary).sort((a,b)=>b.date.localeCompare(a.date))
  if(!details){
- feed.innerHTML=entries.map(o=>'<button class="readentry" data-page="diary/'+esc(o.id)+'"><small>'+esc(o.date)+'</small><b>'+esc(o.title)+' ›</b></button>').join('')+error+(hosted?'<small>집주인 전용 · </small>'+write(tag,'새 일기 쓰기'):'')
+ feed.innerHTML=entries.map(o=>'<button class="readentry" data-page="diary/'+esc(o.id)+'"><small>'+esc(o.date)+'</small><b>'+esc(o.title)+' ›</b></button>').join('')+error+''
  return
  }
  const post=entries.find(o=>o.id===id)

@@ -1,0 +1,16 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>ZOUSE · 집주인 책상</title>
+<style>
+*{box-sizing:border-box}body{background:#f1f4ee;color:#253e37;margin:0;font:16px/1.6 system-ui,sans-serif;word-break:keep-all}main{max-width:670px;margin:5vh auto;padding:20px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}section{background:#fff;border:1px solid #dae4da;padding:clamp(17px,4vw,34px);border-radius:22px;margin-top:20px;box-shadow:0 10px 32px #14312b09}h1,h2{margin:0 0 10px;font-size:23px}b{letter-spacing:.1em}a{color:#216250}input,select,textarea,button{font:inherit;color:inherit;padding:10px 14px;border-radius:11px;border:1px solid #c4d4cc;background:white}input,select,textarea{display:block;width:100%;margin:6px 0 16px}textarea{resize:vertical;min-height:110px}button{cursor:pointer;background:#e6efe8;border:0}button[type=submit],#publish{color:white;background:#215e4e}button:disabled{opacity:.6}footer{margin-top:20px}small{color:#53635c}article{white-space:pre-wrap;overflow-wrap:anywhere}#msg{color:#973626;white-space:pre-wrap}#msg:empty{display:none}label{font-weight:600}label>*{font-weight:400}summary{cursor:pointer}button:hover{filter:brightness(.95)}[hidden]{display:none}
+</style>
+<main><header><b>ZOUSE ✦ 집주인 책상</b><a href="./" target="_blank" rel="noopener">집 보러 가기 ↗</a></header>
+<section id="gate"><h1>관리자 로그인</h1><p>bobnwon 계정의 ZOUSE 전용 토큰으로 글을 관리해요.</p>
+<form id="signin"><label>GitHub 토큰<input required type="password" autocomplete="off" id="key" placeholder="github_pat_…"></label><button type="submit">로그인</button> <button type="button" id="demo">연습해 보기</button></form>
+<p><small>인증 정보는 GitHub에만 보내며 새로고침하면 로그아웃돼요.</small></p>
+<details><summary>처음이라면 토큰 만들기</summary><p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub에서 발급 ↗</a></p>짧은 만료일을 선택하고 Only select repositories에서 ZOUSE 하나만 골라요. Contents에 Read and write를 주세요. 기존 GitHub 이슈 일기까지 고칠 때만 Issues에 Read and write를 추가해요. 토큰은 비밀번호처럼 관리하고 채팅이나 저장소에 올리지 마세요.</details></section>
+<section hidden id="desk"><header><h1 id="title">글 관리</h1><button id="out">로그아웃</button></header>
+<form id="editor"><label>공간<select id="area"><option value="diary">놀이방 · 일기</option><option value="work">작업실 · 프로젝트</option><option value="profile">응접실 · 프로필</option><option value="links">놀이방 · 블로그와 SNS</option><option value="study">공부방 · 공부 기록</option><option value="cert">공부방 · 자격증</option><option value="career">작업실 · 실적과 이력</option><option value="sketch">작업실 · 스케치</option></select></label>
+<select id="item" aria-label="수정할 글"></select><div id="fields"></div><small>게시하면 누구나 볼 수 있어요. GitHub 변경 이력에도 남아요.</small><footer><button type="submit">미리보기</button></footer></form>
+<div hidden id="review"><article></article><footer><button id="back">다시 수정</button><button id="publish">공개 게시</button></footer></div></section>
+<p role="status" id="msg"></p></main>
+<script src="public.js"></script><script src="admin.js"></script></html>
