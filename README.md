@@ -4,10 +4,10 @@
 
 ## 처음 올리기
 
-1. https://github.com/new 에서 빈 공개 저장소 jiwon-space를 만드세요. 기존 저장소를 덮어쓸 필요가 없어요.
+1. https://github.com/new 에서 빈 공개 저장소를 만드세요. 기존 저장소를 덮어쓸 필요가 없어요.
 2. ZIP 압축을 풀고 폴더 안의 파일 전체를 저장소의 Upload files에 올린 뒤 Commit changes를 누르세요. index.html이 저장소 첫 화면에 보여야 해요.
 3. Settings → Pages → Build and deployment에서 Deploy from a branch를 고르고 main, /(root)를 선택해 Save를 누르세요.
-4. 배포 후 Settings → Pages의 Visit site로 열어요. bobnwon 계정에 jiwon-space로 만들면 https://bobnwon.github.io/jiwon-space/ 입니다.
+4. 배포 후 Settings → Pages의 Visit site로 열어요. 계정에 space로 만들면 https://(사용자명).github.io/space/ 입니다.
 
 ## 글과 댓글
 
